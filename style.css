@@ -45,7 +45,7 @@ button {
     align-items: center;
 }
 
-.brand-logo{
+.brand-logo {
     background: blue;
     border-radius: 10px;
     padding: 12px 16px;
@@ -53,37 +53,37 @@ button {
     font-size: 23px;
 }
 
-.brand{
+.brand {
     color: pink;
     letter-spacing: 3px;
 }
 
-.brand h1{
+.brand h1 {
     color: aquamarine;
     letter-spacing: 3px;
 }
 
-.brand p{
+.brand p {
     color: #287ee8;
     font-size: 9px;
 }
 
-nav{
+nav {
     display: flex;
     gap: 20px;
 }
 
-nav a{
+nav a {
     color: blueviolet;
     font-size: 13px;
     text-decoration: none;
 }
 
-nav a:hover{
+nav a:hover {
     color: bisque;
 }
 
-.header-right{
+.header-right {
     display: flex;
     gap: 8px;
     align-items: center;
@@ -91,15 +91,59 @@ nav a:hover{
     font-size: 11px;
 }
 
-.online-dot{
+.online-dot {
     width: 9px;
     height: 9px;
     background: green;
     border-radius: 50%;
 }
 
-#clock{
-    color:white;
+#clock {
+    color: white;
     font-family: monospace;
     margin-left: 10px;
+}
+
+.page {
+    padding: 35px 5%;
+}
+
+.page p {
+    color: pink;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+.kpi-card {
+    background: rgb(2, 48, 76);
+    border: 1px solid rgba(246, 238, 5, 0.4);
+    border-radius: 12px;
+    padding: 20px;
+    translation: 0.2s;
+}
+
+.kpi-card span {
+    color: #287ee8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.kpi-card h1 {
+    color: aquamarine;
+    font-size: 32px;
+    margin: 10px 0 6px;
+}
+
+.kpi-card p {
+    color: pink;
+    font-size: 12px;
+}
+.kpi-card:hover {
+    border-color: blue;
+    transform: translateY(-2px);
 }
